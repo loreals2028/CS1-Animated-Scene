@@ -25,6 +25,49 @@ body {
  border: 5px solid black;
  background-color: white;
  overflow: hidden; /* contain objects "on-screen" */
+ 
+ background: url('kitchen-tianas.avif');
+ background-size: cover;
+ overflow: hidden;
+}
+
+#tiana {
+    width: 400px;
+    position: relative;
+    top: 190px;
+    left: 100px;
+    z-index: 11;
+
+}
+
+#platter {
+    width: 300px;
+    position: relative;
+    top: 3px;
+    right: -165px;
+    z-index: 11;
+
+    animation-name: rotate;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes rotate{
+    0% {
+        transform: rotate(0deg);
+
+    }
+    50%{
+        transform: rotate(10deg) ;
+        
+
+    }
+    
+    100% {
+        transform: rotate(4deg) ;
+
+    }
 }
 
 
